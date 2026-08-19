@@ -1,0 +1,7 @@
+{
+  "site_name": "rivr",
+  "custom_domain": "rivr.app.svralabs.com",
+  "build_command": "npm run build",
+  "build_output": "dist",
+  "framework": "react"
+}
